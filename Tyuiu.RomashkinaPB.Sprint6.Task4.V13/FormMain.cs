@@ -17,7 +17,7 @@ namespace Tyuiu.RomashkinaPB.Sprint6.Task4.V13
 
         private void button1_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 4 выполнила студентка группы АСОиУб-26-1 Ромашкина Полина Борисовна", "Сообщение", MessageBoxButtons.OK);
+            MessageBox.Show("Таск 5 выполнила студентка группы АСОиУб-26-1 Ромашкина Полина Борисовна", "Сообщение", MessageBoxButtons.OK);
         }
 
         private void textBox2_TextChanged(object sender, EventArgs e)
