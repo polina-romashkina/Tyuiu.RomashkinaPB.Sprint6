@@ -16,12 +16,12 @@ namespace Tyuiu.RomashkinaPB.Sprint6.Task6.V7.Lib
                     string[] words = line.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
                     if (words.Length >= 3)
                     {
-                        resstr += words[2] + Environment.NewLine;
+                        resstr += words[2] + " ";
                     }
                 }
 
             }
-            return resstr;
+            return resstr.Trim();
         }
     }
 }
