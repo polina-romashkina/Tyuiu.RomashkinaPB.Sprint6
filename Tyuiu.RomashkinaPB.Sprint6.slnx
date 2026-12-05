@@ -34,4 +34,9 @@
     <Project Path="Tyuiu.RomashkinaPB.Sprint6.Task6.V7.Test/Tyuiu.RomashkinaPB.Sprint6.Task6.V7.Test.csproj" Id="69a6dd03-f76f-450c-ba33-38e5721f771f" />
     <Project Path="Tyuiu.RomashkinaPB.Sprint6.Task6.V7/Tyuiu.RomashkinaPB.Sprint6.Task6.V7.csproj" Id="146559bf-d04c-4ca6-b3bc-4f71c04810f9" />
   </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.RomashkinaPB.Sprint6.Task7.V28.Lib/Tyuiu.RomashkinaPB.Sprint6.Task7.V28.Lib.csproj" Id="ad330e62-cf84-4475-89b2-3f3658f10116" />
+    <Project Path="Tyuiu.RomashkinaPB.Sprint6.Task7.V28.Test/Tyuiu.RomashkinaPB.Sprint6.Task7.V28.Test.csproj" Id="80bd41ea-331e-4ab8-8d17-15c0aee5ff40" />
+    <Project Path="Tyuiu.RomashkinaPB.Sprint6.Task7.V28/Tyuiu.RomashkinaPB.Sprint6.Task7.V28.csproj" Id="7a3802b1-ba4e-4e55-a09e-54b7bacb5009" />
+  </Folder>
 </Solution>

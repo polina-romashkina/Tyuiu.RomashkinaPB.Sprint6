@@ -14,7 +14,7 @@ namespace Tyuiu.RomashkinaPB.Sprint6.Task5.V20
         string path = @"C:/DataSprint6/InPutDataFileTask5V20.txt";
         private void button2_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Таск 4 выполнила студентка группы АСОиУб-26-1 Ромашкина Полина Борисовна", "Сообщение", MessageBoxButtons.OK);
+            MessageBox.Show("Таск 5 выполнила студентка группы АСОиУб-26-1 Ромашкина Полина Борисовна", "Сообщение", MessageBoxButtons.OK);
         }
 
         private void buttonDone_RPB_Click(object sender, EventArgs e)
